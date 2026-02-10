@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
-            Console.WriteLine("Ella Eecloo");
+            Console.WriteLine("Ella Eecloo!");
         }
     }
 }
